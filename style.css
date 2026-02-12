@@ -1,0 +1,792 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --main-color: #ff305b;
+    --bg-color: #f1f1f1;
+    --bg-secoundry: #333333;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+p {
+    line-height: 1.5;
+}
+
+.container {
+    width: 75%;
+    margin: auto;
+}
+
+#home {
+    background-color: aqua;
+    height: 100vh;
+    position: relative;
+    background-image: url('./header.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    z-index: 1;
+}
+
+#home::before {
+    z-index: -1;
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+nav ul {
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+.logo {
+    color: var(--main-color);
+    font-size: 24px;
+    font-weight: 500;
+    font-family: "Roboto", sans-serif;
+}
+
+nav ul li a {
+    color: white;
+    font-family: "Roboto", sans-serif;
+    letter-spacing: 0.5px;
+    font-weight: 300;
+    text-transform: capitalize;
+}
+
+nav ul li a:hover {
+    color: var(--main-color);
+    transition: 1s;
+}
+
+nav .fa-bars {
+    color: white;
+    font-size: 25px;
+    display: none;
+}
+
+.home_content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 85%;
+    text-align: center;
+}
+
+.home_content h3 {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 24px;
+    font-family: "Source Sans 3", sans-serif;
+}
+
+.home_content h1 {
+    font-size: 70px;
+    color: var(--main-color);
+    font-weight: bold;
+    text-transform: uppercase;
+    font-family: "Source Sans 3", sans-serif;
+}
+
+.typing-text span {
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 2px solid #fff;
+    vertical-align: bottom;
+    animation: typing 1.5s steps(8) infinite alternate;
+
+    padding-right: 2px;
+}
+
+#about {
+    padding: 100px 0;
+}
+
+@keyframes typing {
+    from {
+        width: 0
+    }
+
+    to {
+        width: 9ch
+    }
+}
+
+.typing-text {
+    color: white;
+    font-size: 26px;
+    text-transform: capitalize;
+    font-family: "Source Sans 3", sans-serif;
+    font-weight: 300;
+}
+
+.about_img {
+    position: relative;
+    border: 8px solid #555555;
+    margin-left: 5rem;
+    width: 85%;
+    height: 95%;
+    border-radius: 5px;
+
+}
+
+.about_img .profile_img {
+    display: block;
+    width: 100%;
+    border-radius: 5px;
+    height: 100%;
+    position: relative;
+    top: 20px;
+    left: 18px;
+}
+
+.about_img .profile_img img {
+    width: 100%;
+    border-radius: 5px;
+    height: 100%;
+    display: block;
+}
+
+.overlay {
+
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    position: absolute;
+    bottom: 0;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    height: 0%;
+}
+
+.profile_img:hover .overlay {
+    opacity: 1;
+    height: 100%;
+    transition: .6s;
+}
+
+.overlay i {
+    font-size: 20px;
+    color: white;
+    margin-right: 20px;
+}
+
+.overlay i:hover {
+    color: var(--main-color);
+    cursor: pointer;
+    transition: 1.5s;
+}
+
+#about .container {
+    display: grid;
+    grid-template-columns: 1.5fr 2fr;
+    gap: 7rem;
+}
+
+#about .text_content h2 {
+    position: relative;
+    padding-left: 13px;
+    font-size: 34px;
+    font-weight: 600;
+    font-family: "Source Sans 3", sans-serif;
+    line-height: 22px;
+    position: relative;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    color: #333333;
+}
+
+.text_content h2::before {
+    background: #ff305b none repeat scroll 0 0;
+    content: "";
+    height: 100%;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 4px;
+}
+
+#about .text_content p {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed #555555;
+    color: #555555;
+    line-height: 1.5;
+    font-family: "Roboto", sans-serif;
+}
+
+.about_row ul li {
+    display: flex;
+    margin-bottom: 20px;
+    align-items: center;
+    color: #555555;
+    font-family: "Roboto", sans-serif;
+}
+
+.about_row {
+    margin-bottom: 20px;
+}
+
+.about_row ul li h5 {
+    font-weight: 600;
+    color: #333333;
+    font-size: 15px;
+    margin-right: 5px;
+}
+
+.about_row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.btn {
+    padding: 10px 20px;
+    background-color: var(--main-color);
+    color: white;
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #ec2403;
+    transition: 1.5s;
+}
+
+#about .text_content .btn {
+    margin-right: 15px;
+}
+
+
+#portfolio, #services,#blog ,#contact{
+    padding: 80px 0;
+
+}
+
+#portfolio .title, #services .title, #testimonial .title, #blog .title,#contact .title {
+    text-align: center;
+}
+
+#portfolio .title h2, #services .title h2, #testimonial .title h2 , #blog .title h2,#contact .title h2{
+    margin-bottom: 20px;
+    font-family: "Source Sans 3", sans-serif;
+    color: #333333;
+    font-size: 40px;
+
+}
+
+#services .row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding-top: 50px;
+    gap: 5px;
+}
+
+#services .card:hover {
+    background-color: white;
+    transition: .4s;
+    border-radius: 5px;
+    border: 5px solid white;
+    box-shadow: 0 15px 20px rgba(255, 255, 255, 0.1);
+}
+
+#services .card:hover i {
+    transform: scale(1.2);
+}
+
+#services .card h3, #info .row .col h3 {
+    font-size: 22px;
+    color: #333333;
+    font-family: "Source Sans 3", sans-serif;
+    margin: 8px 0;
+}
+
+#services .card p, #info .row .col p {
+    color: #555555;
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+}
+
+#services {
+    background-color: var(--bg-color);
+}
+
+#services .row .card {
+    text-align: center;
+    padding: 50px 10px;
+    border: none;
+}
+
+#services .row .card i, #info .row .col i {
+    font-size: 25px;
+    color: var(--main-color);
+}
+
+#portfolio .row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+#portfolio .row img {
+    width: 100%;
+    margin-bottom: 2rem;
+}
+
+.middle_line {
+    display: block;
+    width: 150px;
+    margin: auto;
+    height: .5px;
+    background-color: var(--main-color);
+    position: relative;
+}
+
+.middle_line::before {
+    content: "";
+    position: absolute;
+    width: 80px;
+    height: .5px;
+    top: -6px;
+    transform: translateX(-50%);
+    background-color: var(--main-color);
+}
+
+.middle_line::after {
+    content: "";
+    position: absolute;
+    width: 80px;
+    height: .5px;
+    bottom: -6px;
+    transform: translateX(-50%);
+    background-color: var(--main-color);
+
+}
+
+#portfolio ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+    margin-bottom: 50px;
+}
+
+#portfolio ul li {
+    margin-right: 30px
+}
+
+#portfolio ul li+a {
+    color: var(--main-color);
+}
+
+#portfolio ul li a {
+    font-family: "Roboto", sans-serif;
+    color: #333333;
+    font-weight: 400;
+}
+
+#info {
+    padding: 50px 0;
+    background-color: var(--bg-color);
+}
+
+#info .row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3rem;
+}
+
+#info .row .col {
+    text-align: center;
+}
+
+#testimonial {
+    padding: 80px 0;
+}
+
+.test_card {
+    background-color: var(--bg-color);
+
+    width: 65%;
+    margin: 50px auto;
+    padding: 20px 40px;
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+}
+
+.test_card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-top: 180px solid #ff305b;
+    border-right: 180px solid transparent;
+    border-radius: 5px;
+    z-index: -1;
+}
+
+.test_img {
+    position: relative;
+    top: -25px;
+
+}
+
+.test_img img {
+    width: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.test_card .content {
+    text-align: left;
+    padding-left: 30px;
+}
+
+.test_card .content h3 {
+    color: #333333;
+    font-family: "Source Sans 3", sans-serif;
+    margin: 10px 0;
+    font-size: 26px;
+font-weight: 600;
+}
+
+.test_card .content h4 a {
+
+    font-size: 15px;
+    color: #777777;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+}
+
+.test_card .content h4 {
+    margin-bottom: 10px;
+}
+.test_card .content p{font-size: 16px;
+    font-style: italic;
+color: #777777;
+font-family: "Roboto", sans-serif;
+margin-bottom: 15px;
+}
+.stars{color: #f1c30d;
+margin-bottom: 40px;
+font-size: 14px;
+}
+#blog{background-color: var(--bg-color);}
+#blog .row{
+    margin-top: 50px;
+display: grid;
+grid-template-columns: repeat(3,1fr);
+gap: 2rem;
+}
+.blog_card{background-color: white;}
+.blog_card img,.blog_card iframe{width: 100%;
+border-radius: 1px;
+}
+.card_content{padding: 20px;}
+.card_content h2{color: #333333;
+    font-family: "Source Sans 3", sans-serif;
+    margin: 5px 0;
+    font-size: 26px;
+font-weight: 500;
+text-transform: capitalize;
+}
+.card_content p{
+    font-size: 16px;
+color: #333333;
+font-family: "Roboto", sans-serif;
+margin-bottom: 15px;
+}
+.card_content a{color: #333333;
+font-family: "Roboto", sans-serif;
+margin-bottom: 15px;
+font-weight: 400;
+}
+#contact .main_content{display: grid;
+width: 70%;
+margin: auto;
+padding-top: 50px;
+grid-template-columns: 1fr;
+}
+textarea,input{width:100% ;
+margin-bottom: 20px;
+height: 40px;
+padding: 6px 12px;
+    font-size: 14px;
+    color: #555;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+textarea:focus,input:focus{outline: #ff305b 1px solid;}
+textarea{height: 100px;}
+#contact .btn{display: inline-block;
+cursor: pointer;
+}
+.main_content :first-child{display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 2rem;
+}
+footer {text-align: center;
+background-color: #333333;
+color: white;
+padding: 50px 15px;
+font-family: "Roboto", sans-serif;
+}
+footer i {color: white; 
+margin-right: 10px;
+font-size: 16px;
+}
+footer i:hover{color: #ff305b;
+transition: .6s;
+}
+footer p{padding-top: 10px;}
+footer span{color: #ff305b;}
+.card_content a i{font-size: 12px;
+font-family: "Roboto", sans-serif;
+font-weight: 600;
+}
+@media (max-width: 599px) {
+    .container {
+        width: 90%;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    nav .fa-bars {
+        display: block;
+    }
+
+    #home {
+        height: 110vh;
+    }
+
+    nav {
+        padding: 20px 0;
+    }
+
+    #about .container {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .about_img .profile_img {
+        position: static;
+    }
+
+    .about_img {
+        margin: auto;
+    }
+
+    #about .text_content {
+        text-align: center;
+    }
+
+    #about .text_content h2 {
+        display: inline-block;
+    }
+
+    #about .text_content p {
+        text-align: left;
+        line-height: 1.5;
+    }
+
+    .about_row {
+        grid-template-columns: 1fr;
+    }
+
+    #portfolio .row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    #portfolio ul {
+        text-align: center;
+        justify-content: space-evenly;
+    }
+
+    #portfolio ul li {
+        margin-right: 0px;
+
+    }
+
+    #services .container .row {
+        grid-template-columns: 1fr;
+    }
+
+    #info .row {
+        grid-template-columns: 1fr;
+    }
+
+.test_card{flex-direction: column;
+padding: 0;
+justify-content: center;
+width: 100%;}
+.test_img{
+top: 30px;
+margin-bottom: 30px;
+}
+.test_card h3,.test_card h4{text-align: center;
+margin-bottom: 20px;}
+.stars{text-align: center;}
+#blog{text-align: center;
+}
+#blog .row{grid-template-columns: 1fr;}
+#contact .container{text-align: center;}
+#contact .main_content{width: 100%;}
+#contact .main_content>.row{grid-template-columns: 1fr;
+gap: 0;
+}
+#contact .btn{margin: auto;}
+}
+
+@media (min-width: 600px) and (max-width: 1024px) {
+   .container {
+        width: 90%;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    nav .fa-bars {
+        display: block;
+    }
+
+    #home {
+        height: 110vh;
+    }
+
+    nav {
+        padding: 20px 0;
+    }
+
+    #about .container {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .about_img .profile_img {
+        position: static;
+    }
+
+    .about_img {
+        margin: auto;
+    }
+
+    #about .text_content {
+        text-align: center;
+    }
+
+    #about .text_content h2 {
+        display: inline-block;
+    }
+
+    #about .text_content p {
+        text-align: left;
+        line-height: 1.5;
+    }
+
+    .about_row {
+        grid-template-columns: 1fr;
+    }
+
+    #portfolio .row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    #portfolio ul {
+        text-align: center;
+        justify-content: space-evenly;
+    }
+
+    #portfolio ul li {
+        margin-right: 0px;
+
+    }
+
+    #services .container .row {
+        grid-template-columns: 1fr 1fr;
+    }
+#services .container .row .card p{font-size: 22px;}
+    #services .container .row .card i{font-size: 30px;}
+
+#info .row {
+        grid-template-columns: 1fr 1fr;
+    }
+
+.test_card{flex-direction: column;
+padding: 0;
+justify-content: center;
+width: 100%;}
+.test_img{
+top: 30px;
+margin-bottom: 30px;
+height: 100%;
+}
+.test_card h3,.test_card h4{text-align: center;
+margin-bottom: 20px;
+
+}
+.test_card .content h3{font-size: 50px;
+text-align: center;
+
+}
+.test_card .content h4{font-size: 30px;}
+.test_card .content{padding: 0;}
+.test_card .content p{font-size: 20px;text-align: center;
+
+}
+.stars{text-align: center;
+
+font-size: 20px;}
+#blog{text-align: center;
+}
+#blog .row{grid-template-columns: 1fr;}
+#contact .container{text-align: center;}
+#contact .main_content{width: 100%;}
+#contact .main_content>.row{grid-template-columns: 1fr;
+gap: 0;
+}
+#contact .btn{margin: auto;
+font-size: 20px;
+}
+}
